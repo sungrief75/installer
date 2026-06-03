@@ -1,9 +1,1 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Мой сайт</title>
-</head>
-<body>
-    <h1>Привет!</h1>
-</body>
-</html>
+Write-Host "Установщик запущен!"
